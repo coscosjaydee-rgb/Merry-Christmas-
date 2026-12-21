@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Gelyn 💙</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-items:center;padding:22px 14px;overflow-x:hidden;
+font-family:Georgia,'Times New Roman',serif;color:#174c7a;
+background:radial-gradient(circle at 20% 15%,#eaf8ff 0 2px,transparent 3px),radial-gradient(circle at 80% 70%,#fff 0 2px,transparent 3px),linear-gradient(145deg,#d9f1ff,#8bc9f2 48%,#4a94d1);background-size:38px 38px,54px 54px,auto}
+.scene{width:min(100%,620px);text-align:center;position:relative;z-index:1}
+.intro{color:#fff;text-shadow:0 2px 10px #397fb5;margin-bottom:20px}
+.intro h1{font-weight:normal;font-size:clamp(32px,8vw,48px);margin:0 0 7px}
+.intro p{font:13px Arial,sans-serif;letter-spacing:2px;margin:0}
+.envelope-wrap{height:220px;display:grid;place-items:center;perspective:900px;margin:0 auto 16px}
+.envelope{position:relative;width:min(82vw,350px);height:205px;cursor:pointer;filter:drop-shadow(0 18px 20px #286b9b55);transition:transform .3s}
+.envelope:hover{transform:translateY(-4px)}
+.back{position:absolute;inset:0;background:#d9efff;border-radius:12px}
+.paper-peek{position:absolute;left:7%;width:86%;height:175px;bottom:12px;background:#fff;border-radius:8px;transition:transform 1s ease;box-shadow:0 3px 10px #3475a333}
+.paper-peek:before{content:'A LITTLE MESSAGE FOR YOU';position:absolute;top:22px;left:0;right:0;text-align:center;color:#79acd1;font:10px Arial;letter-spacing:2px}
+.front{position:absolute;inset:0;border-radius:0 0 12px 12px;background:linear-gradient(145deg,#9ed5f8,#5a9fd6);clip-path:polygon(0 0,50% 58%,100% 0,100% 100%,0 100%);z-index:3}
+.flap{position:absolute;inset:0 0 auto;height:120px;background:linear-gradient(145deg,#c5e8ff,#79b9e8);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .9s ease;z-index:4;filter:drop-shadow(0 3px 2px #3779a055)}
+.seal{position:absolute;z-index:5;left:50%;top:93px;transform:translateX(-50%);width:43px;height:43px;border-radius:50%;background:#f5fbff;border:2px solid #9ac9ec;display:grid;place-items:center;color:#4c91c8;font-size:23px;transition:opacity .4s}
+.envelope.open .flap{transform:rotateX(180deg);z-index:1}
+.envelope.open .seal{opacity:0}
+.envelope.open .paper-peek{transform:translateY(-115px);transition-delay:.45s}
+.hint{font:13px Arial,sans-serif;color:#fff;letter-spacing:.5px;text-shadow:0 1px 5px #3777a7}
+.letter{display:none;text-align:left;margin:22px auto 0;padding:clamp(24px,6vw,43px);width:100%;background:linear-gradient(155deg,#fff,#e9f6ff);border:2px solid #fff;border-radius:22px;box-shadow:0 18px 50px #205d9138;animation:rise 1s ease both;position:relative}
+.letter.show{display:block}
+@keyframes rise{from{opacity:0;transform:translateY(35px) scale(.97)}to{opacity:1;transform:translateY(0) scale(1)}}
+.letter h2{text-align:center;font-size:clamp(28px,7vw,39px);font-weight:normal;color:#347fb9;margin:0 0 5px}
+.sub{text-align:center;color:#91b9d8;font:10px Arial;letter-spacing:2px;margin-bottom:26px}
+.letter p{font-size:clamp(16px,3.8vw,18px);line-height:1.8;margin:0 0 16px}
+.end{text-align:center;color:#438dc4;font-size:19px;margin-top:25px}
+.heart{position:fixed;bottom:-30px;color:#eaf8ff;opacity:0;pointer-events:none;animation:floatUp linear forwards;text-shadow:0 2px 8px #4b8fbd}
+@keyframes floatUp{0%{transform:translateY(0) rotate(0) scale(.7);opacity:0}15%{opacity:.9}100%{transform:translateY(-110vh) rotate(35deg) scale(1.25);opacity:0}}
+.small{font:11px Arial,sans-serif;color:#eaf7ff;margin-top:18px;letter-spacing:1px}
+button{border:1px solid #fff;background:#f2faff;color:#397eaf;border-radius:30px;padding:11px 20px;font:14px Arial;cursor:pointer;margin-top:14px}
+@media(max-width:420px){.envelope-wrap{height:200px}.envelope{height:185px}.flap{height:108px}.seal{top:83px}}
+</style>
+</head>
+<body>
+<main class="scene">
+  <header class="intro"><h1>For Gelyn 💙</h1><p>A LITTLE CHRISTMAS SURPRISE</p></header>
+  <div class="envelope-wrap">
+    <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Open the letter" onclick="openLetter()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openLetter()}">
+      <div class="back"></div><div class="paper-peek"></div><div class="front"></div><div class="flap"></div><div class="seal">♡</div>
+    </div>
+  </div>
+  <div class="hint" id="hint">Tap the envelope to open your letter ♡</div>
+  <article class="letter" id="letter">
+    <h2>Merry Christmas!!</h2>
+    <div class="sub">A LITTLE MESSAGE FROM ME TO YOU</div>
+    <p>Hi Gelyn! Merry Christmas!!</p>
+    <p>I have to tell you something. I know that you notice my notes (assuming yarn), and yes, those notes are all for you.</p>
+    <p>I want to be honest with you: I like you. I didn't plan this; I just suddenly started liking you. But I know I shouldn't because you have already someone you liked, and I respect that.</p>
+    <p>I'm not telling you this because I expect anything in return. I simply wanted to be honest about how I feel. If you don't feel the same way, it's completely okay. I respect your feelings, and I won't hold it against you.</p>
+    <p>Enjoy your Christmas 💙🩵💙</p>
+    <div class="end">With a little courage ♡</div>
+  </article>
+  <div class="small">MADE WITH SINCERITY &amp; A LITTLE CHRISTMAS MAGIC</div>
+</main>
+<script>
+let opened=false;
+function floatHeart(){
+ const h=document.createElement('span');h.className='heart';h.textContent=['♡','♥','💙','🩵'][Math.floor(Math.random()*4)];
+ h.style.left=(Math.random()*100)+'vw';h.style.fontSize=(16+Math.random()*20)+'px';h.style.animationDuration=(5+Math.random()*5)+'s';
+ document.body.appendChild(h);setTimeout(()=>h.remove(),10500);
+}
+function openLetter(){
+ if(opened)return;opened=true;
+ document.getElementById('envelope').classList.add('open');
+ document.getElementById('hint').textContent='A little message, just for you... 💙';
+ for(let i=0;i<18;i++)setTimeout(floatHeart,i*160);
+ setTimeout(()=>{document.getElementById('letter').classList.add('show');document.getElementById('hint').style.display='none';},1250);
+}
+</script>
+</body>
+</html>
